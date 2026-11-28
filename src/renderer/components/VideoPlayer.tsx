@@ -710,7 +710,7 @@ export default function VideoPlayer(props: VideoPlayerProps) {
   }, []);
   const startCountdown = useCallback(() => {
     clearAuto();
-    let n = 5;
+    let n = 1;
     setNextCount(n);
     autoTimerRef.current = setInterval(() => {
       n -= 1;
